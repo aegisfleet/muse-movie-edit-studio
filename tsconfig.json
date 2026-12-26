@@ -6,12 +6,18 @@
     "jsx": "react-jsx",
     "strict": true,
     "noEmit": true,
-    "lib": ["DOM", "DOM.Iterable", "ES2022"],
+    "lib": [
+      "DOM",
+      "DOM.Iterable",
+      "ES2022"
+    ],
     "esModuleInterop": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
-    "baseUrl": ".",
     "resolveJsonModule": true
   },
-  "include": ["src/**/*", "remotion.config.ts"]
+  "include": [
+    "src/**/*",
+    "remotion.config.ts"
+  ]
 }
